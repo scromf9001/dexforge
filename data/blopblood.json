@@ -3,12 +3,12 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-10T18:16:17.229620+00:00",
+  "updated_at": "2026-12-10T19:40:49.580565+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
       "unique_owned": 282,
-      "total_owned": 1350,
+      "total_owned": 1354,
       "completion_percent": 73.06,
       "variants_available": 33,
       "variants_owned": 11
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2559,
-      "success": 1174,
-      "accuracy_percent": 45.88,
+      "thrown": 2566,
+      "success": 1178,
+      "accuracy_percent": 45.91,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 361,
-          "success": 124,
-          "accuracy_percent": 34.35
+          "thrown": 366,
+          "success": 126,
+          "accuracy_percent": 34.43
         },
         "great ball": {
-          "thrown": 2061,
-          "success": 989,
-          "accuracy_percent": 47.99
+          "thrown": 2062,
+          "success": 990,
+          "accuracy_percent": 48.01
         },
         "ultra ball": {
-          "thrown": 130,
-          "success": 54,
-          "accuracy_percent": 41.54
+          "thrown": 131,
+          "success": 55,
+          "accuracy_percent": 41.98
         },
         "master ball": {
           "thrown": 7,
@@ -177,10 +177,10 @@
         }
       }
     },
-    "pokecoins": 12329,
+    "pokecoins": 1369,
     "journey": {
-      "watch_hours": 1103,
-      "follow_age": "1 Year(s), 5 Month(s), 1 Day(s)",
+      "watch_hours": 1105,
+      "follow_age": "1 Year(s), 5 Month(s), 2 Day(s)",
       "sub_age": "1 Year(s), 2 Month(s), 20 Day(s)",
       "sub_months": 15,
       "subs_gifted": 0,
@@ -189,26 +189,27 @@
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
       "streams_watched": 317,
-      "chat_messages": 35809,
-      "commands_run": 57972,
-      "times_tagged": 6777,
+      "chat_messages": 35889,
+      "commands_run": 58104,
+      "times_tagged": 6794,
       "times_evolved": 83,
       "times_traded": 7,
       "times_eggs_hatched": 35,
       "ball_distribution": {
-        "poke ball": 14.11,
-        "great ball": 80.54,
-        "ultra ball": 5.08,
+        "poke ball": 14.26,
+        "great ball": 80.36,
+        "ultra ball": 5.11,
         "master ball": 0.27
       },
       "pokebag": {
         "Egg": 1,
         "Fire Stone": 1,
+        "Great Ball": 49,
         "Leaf Stone": 1,
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 9
+        "Ultra Ball": 8
       }
     }
   },
@@ -5705,7 +5706,7 @@
     },
     {
       "name": "Poliwag",
-      "count": 17,
+      "count": 18,
       "owned": true,
       "pokedex_number": 60,
       "form": "",
@@ -21755,7 +21756,7 @@
     },
     {
       "name": "Shuckle",
-      "count": 8,
+      "count": 9,
       "owned": true,
       "pokedex_number": 213,
       "form": "",
@@ -29071,7 +29072,7 @@
     },
     {
       "name": "Whismur",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 293,
       "form": "",
@@ -34677,7 +34678,7 @@
     },
     {
       "name": "Duskull",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 355,
       "form": "",
@@ -34757,7 +34758,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 2889
+      "friendship_points": 2974
     },
     {
       "name": "Dusclops",
@@ -34841,7 +34842,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 2889
+      "friendship_points": 2974
     },
     {
       "name": "Tropius",
@@ -37835,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 2889,
+    "friendship_points": 2974,
     "times_pet": 30,
     "times_fed": 0
   }
