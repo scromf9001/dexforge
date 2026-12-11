@@ -3,12 +3,12 @@
     "username": "versothegoat",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1aac310c-1b9e-4cf0-bc50-b0e89960aeeb-profile_image-300x300.jpeg"
   },
-  "updated_at": "2026-12-11T16:43:12.616502+00:00",
+  "updated_at": "2026-12-11T17:09:53.185275+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
       "unique_owned": 232,
-      "total_owned": 422,
+      "total_owned": 423,
       "completion_percent": 60.1,
       "variants_available": 33,
       "variants_owned": 8
@@ -150,9 +150,9 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1549,
-      "success": 695,
-      "accuracy_percent": 44.87,
+      "thrown": 1553,
+      "success": 696,
+      "accuracy_percent": 44.82,
       "most_used": "great ball",
       "details": {
         "poke ball": {
@@ -161,14 +161,14 @@
           "accuracy_percent": 29.8
         },
         "great ball": {
-          "thrown": 1166,
-          "success": 576,
+          "thrown": 1168,
+          "success": 577,
           "accuracy_percent": 49.4
         },
         "ultra ball": {
-          "thrown": 125,
+          "thrown": 127,
           "success": 40,
-          "accuracy_percent": 32.0
+          "accuracy_percent": 31.5
         },
         "master ball": {
           "thrown": 3,
@@ -177,9 +177,9 @@
         }
       }
     },
-    "pokecoins": 21781,
+    "pokecoins": 20439,
     "journey": {
-      "watch_hours": 462,
+      "watch_hours": 463,
       "follow_age": "9 Month(s), 6 Day(s)",
       "sub_age": "10 Month(s), 15 Day(s)",
       "sub_months": 11,
@@ -189,21 +189,21 @@
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
       "streams_watched": 219,
-      "chat_messages": 45688,
-      "commands_run": 67001,
-      "times_tagged": 9326,
+      "chat_messages": 45786,
+      "commands_run": 67164,
+      "times_tagged": 9347,
       "times_evolved": 156,
-      "times_traded": 37,
+      "times_traded": 38,
       "times_eggs_hatched": 9,
       "ball_distribution": {
-        "poke ball": 16.46,
-        "great ball": 75.27,
-        "ultra ball": 8.07,
+        "poke ball": 16.42,
+        "great ball": 75.21,
+        "ultra ball": 8.18,
         "master ball": 0.19
       },
       "pokebag": {
         "Egg": 1,
-        "Great Ball": 22
+        "Great Ball": 20
       }
     }
   },
@@ -2454,7 +2454,7 @@
     },
     {
       "name": "Pikachu",
-      "count": 4,
+      "count": 3,
       "owned": true,
       "pokedex_number": 25,
       "form": "",
@@ -16352,7 +16352,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 5772
+      "friendship_points": 5809
     },
     {
       "name": "Togetic",
@@ -16456,7 +16456,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 5772,
+      "friendship_points": 5809,
       "friendship_requirement": 2500,
       "friendship_progress_percent": 100
     },
@@ -28142,7 +28142,7 @@
     },
     {
       "name": "Surskit",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 283,
       "form": "",
@@ -31384,7 +31384,7 @@
     },
     {
       "name": "Wailmer",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 320,
       "form": "",
@@ -31461,7 +31461,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -37830,8 +37830,8 @@
     "primary_type": "Fairy",
     "secondary_type": null,
     "evolution_line_id": "87",
-    "friendship_points": 5772,
-    "times_pet": 108,
+    "friendship_points": 5809,
+    "times_pet": 109,
     "times_fed": 18
   }
 }
