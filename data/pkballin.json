@@ -1,15 +1,15 @@
 {
   "user": {
     "username": "pkballin",
-    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d4b66956-41e0-4023-8774-fc5030715242-profile_image-300x300.jpeg"
+    "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/eff207fe-bd03-4804-9c25-e1af6d623869-profile_image-300x300.jpeg"
   },
-  "updated_at": "2026-10-17T20:03:28.454839+00:00",
+  "updated_at": "2026-12-13T19:58:58.128251+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 2,
-      "total_owned": 2,
-      "completion_percent": 0.52,
+      "unique_owned": 4,
+      "total_owned": 4,
+      "completion_percent": 1.04,
       "variants_available": 33,
       "variants_owned": 0
     },
@@ -35,15 +35,15 @@
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 1,
+        "owned": 3,
         "total": 135,
-        "completion_percent": 0.74,
+        "completion_percent": 2.22,
         "total_lines": 73,
         "lines_completed": 1
       }
     },
     "evolution": {
-      "total_evolutions_owned": 2,
+      "total_evolutions_owned": 4,
       "total_evolutions_available": 386,
       "lines_completed": 1,
       "total_lines": 202,
@@ -53,14 +53,14 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 2
+        "1": 4
       }
     },
     "types": {
       "grass": {
-        "owned": 0,
+        "owned": 1,
         "total": 33,
-        "completion_percent": 0.0
+        "completion_percent": 3.03
       },
       "fire": {
         "owned": 0,
@@ -88,9 +88,9 @@
         "completion_percent": 0.0
       },
       "electric": {
-        "owned": 0,
+        "owned": 1,
         "total": 19,
-        "completion_percent": 0.0
+        "completion_percent": 5.26
       },
       "ground": {
         "owned": 0,
@@ -148,20 +148,20 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1,
-      "success": 1,
-      "accuracy_percent": 100.0,
+      "thrown": 4,
+      "success": 3,
+      "accuracy_percent": 75.0,
       "most_used": "poke ball",
       "details": {
         "poke ball": {
-          "thrown": 1,
+          "thrown": 2,
           "success": 1,
-          "accuracy_percent": 100.0
+          "accuracy_percent": 50.0
         },
         "great ball": {
-          "thrown": 0,
-          "success": 0,
-          "accuracy_percent": 0
+          "thrown": 2,
+          "success": 2,
+          "accuracy_percent": 100.0
         },
         "ultra ball": {
           "thrown": 0,
@@ -175,10 +175,10 @@
         }
       }
     },
-    "pokecoins": 391,
+    "pokecoins": 311,
     "journey": {
       "watch_hours": 0,
-      "follow_age": "<1 Day",
+      "follow_age": "1 Month(s), 27 Day(s)",
       "sub_age": "Not Subscribed",
       "sub_months": 0,
       "subs_gifted": 0,
@@ -186,16 +186,16 @@
       "total_donated": 0.0,
       "primary_role": "Follower",
       "sub_tier": "Not Subscribed",
-      "streams_watched": 1,
-      "chat_messages": 42,
-      "commands_run": 79,
-      "times_tagged": 9,
+      "streams_watched": 3,
+      "chat_messages": 139,
+      "commands_run": 249,
+      "times_tagged": 25,
       "times_evolved": 0,
       "times_traded": 0,
       "times_eggs_hatched": 0,
       "ball_distribution": {
-        "poke ball": 100.0,
-        "great ball": 0.0,
+        "poke ball": 50.0,
+        "great ball": 50.0,
         "ultra ball": 0.0,
         "master ball": 0.0
       },
@@ -9481,7 +9481,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 0
+      "friendship_points": 52
     },
     {
       "name": "Kingler",
@@ -9565,7 +9565,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 0
+      "friendship_points": 52
     },
     {
       "name": "Voltorb",
@@ -25165,8 +25165,8 @@
     },
     {
       "name": "Treecko",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 252,
       "form": "",
       "is_variant": false,
@@ -30451,8 +30451,8 @@
     },
     {
       "name": "Electrike",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 309,
       "form": "",
       "is_variant": false,
@@ -37820,5 +37820,15 @@
       "friendship_points": 0
     }
   ],
-  "companion": null
+  "companion": {
+    "name": "Jirachi",
+    "pokedex_number": 385,
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/dream-world/385.svg",
+    "primary_type": "Steel",
+    "secondary_type": "Psychic",
+    "evolution_line_id": "202",
+    "friendship_points": 0,
+    "times_pet": 2,
+    "times_fed": 0
+  }
 }
