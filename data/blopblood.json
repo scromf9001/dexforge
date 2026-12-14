@@ -3,13 +3,13 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-13T19:26:27.110519+00:00",
+  "updated_at": "2026-12-14T19:14:45.834198+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 285,
+      "unique_owned": 286,
       "total_owned": 1369,
-      "completion_percent": 73.83,
+      "completion_percent": 74.09,
       "variants_available": 33,
       "variants_owned": 11
     },
@@ -35,15 +35,15 @@
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 57,
+        "owned": 58,
         "total": 135,
-        "completion_percent": 42.22,
+        "completion_percent": 42.96,
         "total_lines": 73,
         "lines_completed": 19
       }
     },
     "evolution": {
-      "total_evolutions_owned": 285,
+      "total_evolutions_owned": 286,
       "total_evolutions_available": 386,
       "lines_completed": 130,
       "total_lines": 202,
@@ -53,9 +53,9 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 169,
+        "1": 168,
         "3": 26,
-        "2": 90
+        "2": 92
       }
     },
     "types": {
@@ -140,9 +140,9 @@
         "completion_percent": 66.67
       },
       "steel": {
-        "owned": 3,
+        "owned": 4,
         "total": 11,
-        "completion_percent": 27.27
+        "completion_percent": 36.36
       }
     },
     "legendary": {
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2600,
-      "success": 1195,
-      "accuracy_percent": 45.96,
+      "thrown": 2610,
+      "success": 1199,
+      "accuracy_percent": 45.94,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 381,
+          "thrown": 383,
           "success": 131,
-          "accuracy_percent": 34.38
+          "accuracy_percent": 34.2
         },
         "great ball": {
-          "thrown": 2079,
-          "success": 1001,
-          "accuracy_percent": 48.15
+          "thrown": 2086,
+          "success": 1005,
+          "accuracy_percent": 48.18
         },
         "ultra ball": {
-          "thrown": 133,
+          "thrown": 134,
           "success": 56,
-          "accuracy_percent": 42.11
+          "accuracy_percent": 41.79
         },
         "master ball": {
           "thrown": 7,
@@ -177,39 +177,39 @@
         }
       }
     },
-    "pokecoins": 12345,
+    "pokecoins": 15555,
     "journey": {
-      "watch_hours": 1114,
-      "follow_age": "1 Year(s), 5 Month(s), 5 Day(s)",
-      "sub_age": "1 Year(s), 2 Month(s), 23 Day(s)",
-      "sub_months": 15,
+      "watch_hours": 1116,
+      "follow_age": "1 Year(s), 5 Month(s), 6 Day(s)",
+      "sub_age": "1 Year(s), 2 Month(s), 24 Day(s)",
+      "sub_months": 16,
       "subs_gifted": 0,
       "bits_donated": 1556,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 321,
-      "chat_messages": 36362,
-      "commands_run": 58795,
-      "times_tagged": 6841,
-      "times_evolved": 84,
+      "streams_watched": 322,
+      "chat_messages": 36453,
+      "commands_run": 58964,
+      "times_tagged": 6864,
+      "times_evolved": 86,
       "times_traded": 7,
       "times_eggs_hatched": 35,
       "ball_distribution": {
-        "poke ball": 14.65,
-        "great ball": 79.96,
-        "ultra ball": 5.12,
+        "poke ball": 14.67,
+        "great ball": 79.92,
+        "ultra ball": 5.13,
         "master ball": 0.27
       },
       "pokebag": {
         "Egg": 1,
         "Fire Stone": 1,
-        "Great Ball": 32,
+        "Great Ball": 25,
         "Leaf Stone": 1,
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 6
+        "Ultra Ball": 5
       }
     }
   },
@@ -16660,7 +16660,7 @@
     },
     {
       "name": "Mareep",
-      "count": 1,
+      "count": 3,
       "owned": true,
       "pokedex_number": 179,
       "form": "",
@@ -16735,7 +16735,7 @@
         }
       ],
       "line_complete": true,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -27172,7 +27172,7 @@
     },
     {
       "name": "Seedot",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 273,
       "form": "",
@@ -29958,7 +29958,7 @@
     },
     {
       "name": "Aron",
-      "count": 4,
+      "count": 1,
       "owned": true,
       "pokedex_number": 304,
       "form": "",
@@ -30065,15 +30065,15 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Lairon",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 305,
       "form": "",
       "is_variant": false,
@@ -30300,8 +30300,8 @@
     },
     {
       "name": "Meditite",
-      "count": 3,
-      "owned": true,
+      "count": 0,
+      "owned": false,
       "pokedex_number": 307,
       "form": "",
       "is_variant": false,
@@ -30373,15 +30373,15 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Medicham",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 308,
       "form": "",
       "is_variant": false,
@@ -32876,7 +32876,7 @@
     },
     {
       "name": "Lunatone",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 337,
       "form": "",
@@ -34758,7 +34758,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3518
+      "friendship_points": 3658
     },
     {
       "name": "Dusclops",
@@ -34842,7 +34842,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3518
+      "friendship_points": 3658
     },
     {
       "name": "Tropius",
@@ -37836,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 3518,
+    "friendship_points": 3658,
     "times_pet": 30,
     "times_fed": 0
   }
