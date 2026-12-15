@@ -3,13 +3,13 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-14T19:14:45.834198+00:00",
+  "updated_at": "2026-12-15T18:36:24.778336+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 286,
-      "total_owned": 1369,
-      "completion_percent": 74.09,
+      "unique_owned": 288,
+      "total_owned": 1366,
+      "completion_percent": 74.61,
       "variants_available": 33,
       "variants_owned": 11
     },
@@ -35,17 +35,17 @@
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 58,
+        "owned": 60,
         "total": 135,
-        "completion_percent": 42.96,
+        "completion_percent": 44.44,
         "total_lines": 73,
-        "lines_completed": 19
+        "lines_completed": 20
       }
     },
     "evolution": {
-      "total_evolutions_owned": 286,
+      "total_evolutions_owned": 288,
       "total_evolutions_available": 386,
-      "lines_completed": 130,
+      "lines_completed": 131,
       "total_lines": 202,
       "stage_totals": {
         "1": 202,
@@ -55,19 +55,19 @@
       "stage_owned": {
         "1": 168,
         "3": 26,
-        "2": 92
+        "2": 94
       }
     },
     "types": {
       "grass": {
-        "owned": 24,
+        "owned": 25,
         "total": 33,
-        "completion_percent": 72.73
+        "completion_percent": 75.76
       },
       "fire": {
-        "owned": 21,
+        "owned": 22,
         "total": 26,
-        "completion_percent": 80.77
+        "completion_percent": 84.62
       },
       "water": {
         "owned": 55,
@@ -150,14 +150,14 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2610,
-      "success": 1199,
-      "accuracy_percent": 45.94,
+      "thrown": 2614,
+      "success": 1200,
+      "accuracy_percent": 45.91,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 383,
-          "success": 131,
+          "thrown": 386,
+          "success": 132,
           "accuracy_percent": 34.2
         },
         "great ball": {
@@ -166,9 +166,9 @@
           "accuracy_percent": 48.18
         },
         "ultra ball": {
-          "thrown": 134,
+          "thrown": 135,
           "success": 56,
-          "accuracy_percent": 41.79
+          "accuracy_percent": 41.48
         },
         "master ball": {
           "thrown": 7,
@@ -177,28 +177,28 @@
         }
       }
     },
-    "pokecoins": 15555,
+    "pokecoins": 15967,
     "journey": {
-      "watch_hours": 1116,
-      "follow_age": "1 Year(s), 5 Month(s), 6 Day(s)",
-      "sub_age": "1 Year(s), 2 Month(s), 24 Day(s)",
+      "watch_hours": 1117,
+      "follow_age": "1 Year(s), 5 Month(s), 7 Day(s)",
+      "sub_age": "1 Year(s), 2 Month(s), 25 Day(s)",
       "sub_months": 16,
       "subs_gifted": 0,
       "bits_donated": 1556,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 322,
-      "chat_messages": 36453,
-      "commands_run": 58964,
-      "times_tagged": 6864,
-      "times_evolved": 86,
+      "streams_watched": 323,
+      "chat_messages": 36475,
+      "commands_run": 59022,
+      "times_tagged": 6869,
+      "times_evolved": 88,
       "times_traded": 7,
       "times_eggs_hatched": 35,
       "ball_distribution": {
-        "poke ball": 14.67,
-        "great ball": 79.92,
-        "ultra ball": 5.13,
+        "poke ball": 14.77,
+        "great ball": 79.8,
+        "ultra ball": 5.16,
         "master ball": 0.27
       },
       "pokebag": {
@@ -209,7 +209,7 @@
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 5
+        "Ultra Ball": 4
       }
     }
   },
@@ -10122,7 +10122,7 @@
     },
     {
       "name": "Hitmonlee",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 106,
       "form": "",
@@ -27172,7 +27172,7 @@
     },
     {
       "name": "Seedot",
-      "count": 4,
+      "count": 1,
       "owned": true,
       "pokedex_number": 273,
       "form": "",
@@ -27267,15 +27267,15 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Nuzleaf",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 274,
       "form": "",
       "is_variant": false,
@@ -31558,7 +31558,7 @@
     },
     {
       "name": "Numel",
-      "count": 4,
+      "count": 1,
       "owned": true,
       "pokedex_number": 322,
       "form": "",
@@ -31642,16 +31642,16 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
-      "evolvable_now": true,
+      "line_complete": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Camerupt",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 323,
       "form": "",
       "is_variant": false,
@@ -31734,7 +31734,7 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -34758,7 +34758,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3658
+      "friendship_points": 3711
     },
     {
       "name": "Dusclops",
@@ -34842,7 +34842,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3658
+      "friendship_points": 3711
     },
     {
       "name": "Tropius",
@@ -37836,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 3658,
+    "friendship_points": 3711,
     "times_pet": 30,
     "times_fed": 0
   }
