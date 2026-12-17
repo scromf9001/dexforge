@@ -3,12 +3,12 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-15T18:36:24.778336+00:00",
+  "updated_at": "2026-12-17T17:06:15.612015+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
       "unique_owned": 288,
-      "total_owned": 1366,
+      "total_owned": 1370,
       "completion_percent": 74.61,
       "variants_available": 33,
       "variants_owned": 11
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2614,
-      "success": 1200,
-      "accuracy_percent": 45.91,
+      "thrown": 2631,
+      "success": 1205,
+      "accuracy_percent": 45.8,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 386,
-          "success": 132,
-          "accuracy_percent": 34.2
+          "thrown": 395,
+          "success": 133,
+          "accuracy_percent": 33.67
         },
         "great ball": {
-          "thrown": 2086,
-          "success": 1005,
-          "accuracy_percent": 48.18
+          "thrown": 2091,
+          "success": 1008,
+          "accuracy_percent": 48.21
         },
         "ultra ball": {
-          "thrown": 135,
-          "success": 56,
-          "accuracy_percent": 41.48
+          "thrown": 138,
+          "success": 57,
+          "accuracy_percent": 41.3
         },
         "master ball": {
           "thrown": 7,
@@ -177,39 +177,39 @@
         }
       }
     },
-    "pokecoins": 15967,
+    "pokecoins": 17331,
     "journey": {
-      "watch_hours": 1117,
-      "follow_age": "1 Year(s), 5 Month(s), 7 Day(s)",
-      "sub_age": "1 Year(s), 2 Month(s), 25 Day(s)",
+      "watch_hours": 1120,
+      "follow_age": "1 Year(s), 5 Month(s), 8 Day(s)",
+      "sub_age": "1 Year(s), 2 Month(s), 26 Day(s)",
       "sub_months": 16,
       "subs_gifted": 0,
       "bits_donated": 1556,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 323,
-      "chat_messages": 36475,
-      "commands_run": 59022,
-      "times_tagged": 6869,
-      "times_evolved": 88,
+      "streams_watched": 324,
+      "chat_messages": 36602,
+      "commands_run": 59273,
+      "times_tagged": 6909,
+      "times_evolved": 89,
       "times_traded": 7,
-      "times_eggs_hatched": 35,
+      "times_eggs_hatched": 36,
       "ball_distribution": {
-        "poke ball": 14.77,
-        "great ball": 79.8,
-        "ultra ball": 5.16,
+        "poke ball": 15.01,
+        "great ball": 79.48,
+        "ultra ball": 5.25,
         "master ball": 0.27
       },
       "pokebag": {
         "Egg": 1,
         "Fire Stone": 1,
-        "Great Ball": 25,
+        "Great Ball": 20,
         "Leaf Stone": 1,
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 4
+        "Ultra Ball": 1
       }
     }
   },
@@ -832,7 +832,7 @@
     },
     {
       "name": "Squirtle",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 7,
       "form": "",
@@ -915,7 +915,7 @@
         }
       ],
       "line_complete": true,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -16016,7 +16016,7 @@
     },
     {
       "name": "Pichu",
-      "count": 4,
+      "count": 5,
       "owned": true,
       "pokedex_number": 172,
       "form": "",
@@ -29552,7 +29552,7 @@
     },
     {
       "name": "Nosepass",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 299,
       "form": "",
@@ -32054,7 +32054,7 @@
     },
     {
       "name": "Trapinch",
-      "count": 3,
+      "count": 1,
       "owned": true,
       "pokedex_number": 328,
       "form": "",
@@ -32137,14 +32137,14 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Vibrava",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 329,
       "form": "",
@@ -34758,7 +34758,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3711
+      "friendship_points": 3877
     },
     {
       "name": "Dusclops",
@@ -34842,11 +34842,11 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3711
+      "friendship_points": 3877
     },
     {
       "name": "Tropius",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 357,
       "form": "",
@@ -35328,7 +35328,7 @@
     },
     {
       "name": "Spheal",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 363,
       "form": "",
@@ -37836,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 3711,
+    "friendship_points": 3877,
     "times_pet": 30,
     "times_fed": 0
   }
