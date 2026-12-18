@@ -3,49 +3,49 @@
     "username": "kingofdorksire",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/33079a92-4d73-43e4-bc50-0d913339d2e0-profile_image-300x300.png"
   },
-  "updated_at": "2026-11-14T18:19:31.744449+00:00",
+  "updated_at": "2026-12-18T18:00:02.208088+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 121,
-      "total_owned": 162,
-      "completion_percent": 31.35,
+      "unique_owned": 134,
+      "total_owned": 190,
+      "completion_percent": 34.72,
       "variants_available": 33,
-      "variants_owned": 7
+      "variants_owned": 8
     },
     "generation_progress": {
       "1": {
         "generation": 1,
         "region": "Kanto",
-        "owned": 66,
+        "owned": 70,
         "total": 151,
-        "completion_percent": 43.71,
+        "completion_percent": 46.36,
         "total_lines": 78,
-        "lines_completed": 10
+        "lines_completed": 13
       },
       "2": {
         "generation": 2,
         "region": "Johto",
-        "owned": 39,
+        "owned": 40,
         "total": 100,
-        "completion_percent": 39.0,
+        "completion_percent": 40.0,
         "total_lines": 51,
-        "lines_completed": 8
+        "lines_completed": 9
       },
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 16,
+        "owned": 24,
         "total": 135,
-        "completion_percent": 11.85,
+        "completion_percent": 17.78,
         "total_lines": 73,
-        "lines_completed": 2
+        "lines_completed": 4
       }
     },
     "evolution": {
-      "total_evolutions_owned": 120,
+      "total_evolutions_owned": 133,
       "total_evolutions_available": 386,
-      "lines_completed": 20,
+      "lines_completed": 26,
       "total_lines": 202,
       "stage_totals": {
         "1": 202,
@@ -53,16 +53,16 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 83,
-        "2": 34,
+        "1": 94,
+        "2": 36,
         "3": 3
       }
     },
     "types": {
       "grass": {
-        "owned": 8,
+        "owned": 9,
         "total": 33,
-        "completion_percent": 24.24
+        "completion_percent": 27.27
       },
       "fire": {
         "owned": 11,
@@ -70,24 +70,24 @@
         "completion_percent": 42.31
       },
       "water": {
-        "owned": 24,
+        "owned": 26,
         "total": 70,
-        "completion_percent": 34.29
+        "completion_percent": 37.14
       },
       "bug": {
-        "owned": 10,
+        "owned": 12,
         "total": 34,
-        "completion_percent": 29.41
+        "completion_percent": 35.29
       },
       "normal": {
-        "owned": 19,
+        "owned": 22,
         "total": 55,
-        "completion_percent": 34.55
+        "completion_percent": 40.0
       },
       "poison": {
-        "owned": 7,
+        "owned": 8,
         "total": 18,
-        "completion_percent": 38.89
+        "completion_percent": 44.44
       },
       "electric": {
         "owned": 9,
@@ -100,9 +100,9 @@
         "completion_percent": 35.29
       },
       "fairy": {
-        "owned": 3,
+        "owned": 4,
         "total": 7,
-        "completion_percent": 42.86
+        "completion_percent": 57.14
       },
       "fighting": {
         "owned": 4,
@@ -115,14 +115,14 @@
         "completion_percent": 30.43
       },
       "rock": {
-        "owned": 4,
+        "owned": 5,
         "total": 21,
-        "completion_percent": 19.05
+        "completion_percent": 23.81
       },
       "ghost": {
-        "owned": 1,
+        "owned": 2,
         "total": 8,
-        "completion_percent": 12.5
+        "completion_percent": 25.0
       },
       "ice": {
         "owned": 3,
@@ -140,9 +140,9 @@
         "completion_percent": 22.22
       },
       "steel": {
-        "owned": 1,
+        "owned": 2,
         "total": 11,
-        "completion_percent": 9.09
+        "completion_percent": 18.18
       }
     },
     "legendary": {
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 541,
-      "success": 230,
-      "accuracy_percent": 42.51,
+      "thrown": 618,
+      "success": 258,
+      "accuracy_percent": 41.75,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 91,
-          "success": 26,
-          "accuracy_percent": 28.57
+          "thrown": 116,
+          "success": 34,
+          "accuracy_percent": 29.31
         },
         "great ball": {
-          "thrown": 410,
-          "success": 188,
-          "accuracy_percent": 45.85
+          "thrown": 460,
+          "success": 207,
+          "accuracy_percent": 45.0
         },
         "ultra ball": {
-          "thrown": 39,
-          "success": 15,
-          "accuracy_percent": 38.46
+          "thrown": 41,
+          "success": 16,
+          "accuracy_percent": 39.02
         },
         "master ball": {
           "thrown": 1,
@@ -177,34 +177,35 @@
         }
       }
     },
-    "pokecoins": 11343,
+    "pokecoins": 25837,
     "journey": {
-      "watch_hours": 438,
-      "follow_age": "7 Month(s), 26 Day(s)",
-      "sub_age": "4 Month(s), 11 Day(s)",
-      "sub_months": 5,
+      "watch_hours": 487,
+      "follow_age": "8 Month(s), 30 Day(s)",
+      "sub_age": "5 Month(s), 7 Day(s)",
+      "sub_months": 6,
       "subs_gifted": 5,
-      "bits_donated": 1065,
+      "bits_donated": 1165,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 2",
-      "streams_watched": 145,
-      "chat_messages": 2885,
-      "commands_run": 6855,
-      "times_tagged": 640,
-      "times_evolved": 42,
+      "streams_watched": 162,
+      "chat_messages": 3289,
+      "commands_run": 7841,
+      "times_tagged": 738,
+      "times_evolved": 43,
       "times_traded": 0,
-      "times_eggs_hatched": 12,
+      "times_eggs_hatched": 14,
       "ball_distribution": {
-        "poke ball": 16.82,
-        "great ball": 75.79,
-        "ultra ball": 7.21,
-        "master ball": 0.18
+        "poke ball": 18.77,
+        "great ball": 74.43,
+        "ultra ball": 6.63,
+        "master ball": 0.16
       },
       "pokebag": {
         "Egg": 1,
         "Great Ball": 18,
         "Moon Stone": 1,
+        "Ultra Ball": 10,
         "Water Stone": 1
       }
     }
@@ -914,7 +915,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8546
+      "friendship_points": 11507
     },
     {
       "name": "Wartortle",
@@ -1004,7 +1005,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8546
+      "friendship_points": 11507
     },
     {
       "name": "Blastoise",
@@ -1094,12 +1095,12 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8546
+      "friendship_points": 11507
     },
     {
       "name": "Caterpie",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 10,
       "form": "",
       "is_variant": false,
@@ -2104,7 +2105,7 @@
     },
     {
       "name": "Spearow",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 21,
       "form": "",
@@ -2185,7 +2186,7 @@
         }
       ],
       "line_complete": true,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -2280,7 +2281,7 @@
     },
     {
       "name": "Ekans",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 23,
       "form": "",
@@ -2361,7 +2362,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -3084,7 +3085,7 @@
     },
     {
       "name": "Nidoran (M)",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 32,
       "form": "",
@@ -3378,8 +3379,8 @@
     },
     {
       "name": "Clefairy",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 35,
       "form": "",
       "is_variant": false,
@@ -3460,7 +3461,7 @@
           "evolution_stage": "3"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -3552,7 +3553,7 @@
           "evolution_stage": "3"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": true,
       "requires_trade": false,
@@ -3560,8 +3561,8 @@
     },
     {
       "name": "Vulpix",
-      "count": 3,
-      "owned": true,
+      "count": 0,
+      "owned": false,
       "pokedex_number": 37,
       "form": "",
       "is_variant": false,
@@ -3649,15 +3650,15 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Ninetales",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 38,
       "form": "",
       "is_variant": false,
@@ -5510,7 +5511,7 @@
     },
     {
       "name": "Growlithe",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 58,
       "form": "",
@@ -7590,7 +7591,7 @@
     },
     {
       "name": "Slowpoke",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 79,
       "form": "",
@@ -9574,7 +9575,7 @@
     },
     {
       "name": "Voltorb",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 100,
       "form": "",
@@ -10984,7 +10985,7 @@
     },
     {
       "name": "Horsea",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 116,
       "form": "",
@@ -12036,8 +12037,8 @@
     },
     {
       "name": "Tauros",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 128,
       "form": "",
       "is_variant": false,
@@ -12090,7 +12091,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -13286,8 +13287,8 @@
     },
     {
       "name": "Aerodactyl",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 142,
       "form": "",
       "is_variant": false,
@@ -13376,7 +13377,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -15168,7 +15169,7 @@
     },
     {
       "name": "Hoothoot",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 163,
       "form": "",
@@ -16094,7 +16095,7 @@
     },
     {
       "name": "Cleffa",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 173,
       "form": "",
@@ -16176,7 +16177,7 @@
           "evolution_stage": "3"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -16656,7 +16657,7 @@
     },
     {
       "name": "Mareep",
-      "count": 1,
+      "count": 3,
       "owned": true,
       "pokedex_number": 179,
       "form": "",
@@ -16731,7 +16732,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -17408,7 +17409,7 @@
     },
     {
       "name": "Hoppip",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 187,
       "form": "",
@@ -17503,7 +17504,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -19830,8 +19831,8 @@
     },
     {
       "name": "Unown P",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 201,
       "form": "p",
       "is_variant": true,
@@ -19896,7 +19897,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -21126,8 +21127,8 @@
     },
     {
       "name": "Dunsparce",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 206,
       "form": "",
       "is_variant": false,
@@ -21180,7 +21181,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -22522,7 +22523,7 @@
     },
     {
       "name": "Corsola",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 222,
       "form": "",
@@ -24064,7 +24065,7 @@
     },
     {
       "name": "Magby",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 240,
       "form": "",
@@ -26364,8 +26365,8 @@
     },
     {
       "name": "Wurmple",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 265,
       "form": "",
       "is_variant": false,
@@ -26898,7 +26899,7 @@
     },
     {
       "name": "Lotad",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 270,
       "form": "",
@@ -26981,7 +26982,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -27514,8 +27515,8 @@
     },
     {
       "name": "Taillow",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 276,
       "form": "",
       "is_variant": false,
@@ -28332,8 +28333,8 @@
     },
     {
       "name": "Shroomish",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 285,
       "form": "",
       "is_variant": false,
@@ -29954,8 +29955,8 @@
     },
     {
       "name": "Aron",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 304,
       "form": "",
       "is_variant": false,
@@ -31170,8 +31171,8 @@
     },
     {
       "name": "Carvanha",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 318,
       "form": "",
       "is_variant": false,
@@ -32790,8 +32791,8 @@
     },
     {
       "name": "Seviper",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 336,
       "form": "",
       "is_variant": false,
@@ -32864,7 +32865,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -34674,8 +34675,8 @@
     },
     {
       "name": "Duskull",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 355,
       "form": "",
       "is_variant": false,
@@ -35324,7 +35325,7 @@
     },
     {
       "name": "Spheal",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 363,
       "form": "",
@@ -35954,8 +35955,8 @@
     },
     {
       "name": "Luvdisc",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 370,
       "form": "",
       "is_variant": false,
@@ -36024,7 +36025,7 @@
           "evolution_stage": "1"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -37832,7 +37833,7 @@
     "primary_type": "Water",
     "secondary_type": null,
     "evolution_line_id": "3",
-    "friendship_points": 8546,
+    "friendship_points": 11507,
     "times_pet": 18,
     "times_fed": 1
   }
