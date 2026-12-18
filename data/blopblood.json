@@ -3,13 +3,13 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-17T17:06:15.612015+00:00",
+  "updated_at": "2026-12-18T19:16:39.323423+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 288,
-      "total_owned": 1370,
-      "completion_percent": 74.61,
+      "unique_owned": 291,
+      "total_owned": 1378,
+      "completion_percent": 75.39,
       "variants_available": 33,
       "variants_owned": 11
     },
@@ -26,26 +26,26 @@
       "2": {
         "generation": 2,
         "region": "Johto",
-        "owned": 86,
+        "owned": 87,
         "total": 100,
-        "completion_percent": 86.0,
+        "completion_percent": 87.0,
         "total_lines": 51,
-        "lines_completed": 40
+        "lines_completed": 41
       },
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 60,
+        "owned": 62,
         "total": 135,
-        "completion_percent": 44.44,
+        "completion_percent": 45.93,
         "total_lines": 73,
-        "lines_completed": 20
+        "lines_completed": 21
       }
     },
     "evolution": {
-      "total_evolutions_owned": 288,
+      "total_evolutions_owned": 291,
       "total_evolutions_available": 386,
-      "lines_completed": 131,
+      "lines_completed": 133,
       "total_lines": 202,
       "stage_totals": {
         "1": 202,
@@ -53,9 +53,9 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 168,
+        "1": 169,
         "3": 26,
-        "2": 94
+        "2": 96
       }
     },
     "types": {
@@ -70,9 +70,9 @@
         "completion_percent": 84.62
       },
       "water": {
-        "owned": 55,
+        "owned": 56,
         "total": 70,
-        "completion_percent": 78.57
+        "completion_percent": 80.0
       },
       "bug": {
         "owned": 25,
@@ -95,9 +95,9 @@
         "completion_percent": 89.47
       },
       "ground": {
-        "owned": 12,
+        "owned": 13,
         "total": 17,
-        "completion_percent": 70.59
+        "completion_percent": 76.47
       },
       "fairy": {
         "owned": 6,
@@ -110,9 +110,9 @@
         "completion_percent": 92.31
       },
       "psychic": {
-        "owned": 16,
+        "owned": 17,
         "total": 23,
-        "completion_percent": 69.57
+        "completion_percent": 73.91
       },
       "rock": {
         "owned": 11,
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2631,
-      "success": 1205,
+      "thrown": 2657,
+      "success": 1217,
       "accuracy_percent": 45.8,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 395,
-          "success": 133,
-          "accuracy_percent": 33.67
+          "thrown": 407,
+          "success": 136,
+          "accuracy_percent": 33.42
         },
         "great ball": {
-          "thrown": 2091,
-          "success": 1008,
-          "accuracy_percent": 48.21
+          "thrown": 2101,
+          "success": 1014,
+          "accuracy_percent": 48.26
         },
         "ultra ball": {
-          "thrown": 138,
-          "success": 57,
-          "accuracy_percent": 41.3
+          "thrown": 142,
+          "success": 60,
+          "accuracy_percent": 42.25
         },
         "master ball": {
           "thrown": 7,
@@ -177,39 +177,39 @@
         }
       }
     },
-    "pokecoins": 17331,
+    "pokecoins": 3276,
     "journey": {
-      "watch_hours": 1120,
-      "follow_age": "1 Year(s), 5 Month(s), 8 Day(s)",
-      "sub_age": "1 Year(s), 2 Month(s), 26 Day(s)",
+      "watch_hours": 1125,
+      "follow_age": "1 Year(s), 5 Month(s), 10 Day(s)",
+      "sub_age": "1 Year(s), 2 Month(s), 28 Day(s)",
       "sub_months": 16,
       "subs_gifted": 0,
-      "bits_donated": 1556,
+      "bits_donated": 1557,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 324,
-      "chat_messages": 36602,
-      "commands_run": 59273,
-      "times_tagged": 6909,
-      "times_evolved": 89,
+      "streams_watched": 325,
+      "chat_messages": 36846,
+      "commands_run": 59688,
+      "times_tagged": 6960,
+      "times_evolved": 91,
       "times_traded": 7,
       "times_eggs_hatched": 36,
       "ball_distribution": {
-        "poke ball": 15.01,
-        "great ball": 79.48,
-        "ultra ball": 5.25,
-        "master ball": 0.27
+        "poke ball": 15.32,
+        "great ball": 79.07,
+        "ultra ball": 5.34,
+        "master ball": 0.26
       },
       "pokebag": {
         "Egg": 1,
         "Fire Stone": 1,
-        "Great Ball": 20,
+        "Great Ball": 10,
         "Leaf Stone": 1,
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 1
+        "Ultra Ball": 17
       }
     }
   },
@@ -3382,7 +3382,7 @@
     },
     {
       "name": "Clefairy",
-      "count": 7,
+      "count": 8,
       "owned": true,
       "pokedex_number": 35,
       "form": "",
@@ -4874,7 +4874,7 @@
     },
     {
       "name": "Diglett",
-      "count": 27,
+      "count": 28,
       "owned": true,
       "pokedex_number": 50,
       "form": "",
@@ -5042,7 +5042,7 @@
     },
     {
       "name": "Meowth",
-      "count": 16,
+      "count": 17,
       "owned": true,
       "pokedex_number": 52,
       "form": "",
@@ -16468,7 +16468,7 @@
     },
     {
       "name": "Natu",
-      "count": 11,
+      "count": 12,
       "owned": true,
       "pokedex_number": 177,
       "form": "",
@@ -18646,7 +18646,7 @@
     },
     {
       "name": "Misdreavus",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 200,
       "form": "",
@@ -23054,7 +23054,7 @@
     },
     {
       "name": "Houndour",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 228,
       "form": "",
@@ -23348,7 +23348,7 @@
     },
     {
       "name": "Phanpy",
-      "count": 3,
+      "count": 1,
       "owned": true,
       "pokedex_number": 231,
       "form": "",
@@ -23424,7 +23424,7 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -23432,8 +23432,8 @@
     },
     {
       "name": "Donphan",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 232,
       "form": "",
       "is_variant": false,
@@ -23508,7 +23508,7 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -27878,8 +27878,8 @@
     },
     {
       "name": "Ralts",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 280,
       "form": "",
       "is_variant": false,
@@ -32332,7 +32332,7 @@
     },
     {
       "name": "Cacnea",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 331,
       "form": "",
@@ -32421,7 +32421,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -32544,7 +32544,7 @@
     },
     {
       "name": "Swablu",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 333,
       "form": "",
@@ -33248,7 +33248,7 @@
     },
     {
       "name": "Corphish",
-      "count": 3,
+      "count": 1,
       "owned": true,
       "pokedex_number": 341,
       "form": "",
@@ -33324,16 +33324,16 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
-      "evolvable_now": true,
+      "line_complete": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Crawdaunt",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 342,
       "form": "",
       "is_variant": false,
@@ -33432,7 +33432,7 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
@@ -34678,7 +34678,7 @@
     },
     {
       "name": "Duskull",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 355,
       "form": "",
@@ -34758,7 +34758,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3877
+      "friendship_points": 4188
     },
     {
       "name": "Dusclops",
@@ -34842,7 +34842,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 3877
+      "friendship_points": 4188
     },
     {
       "name": "Tropius",
@@ -37836,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 3877,
+    "friendship_points": 4188,
     "times_pet": 30,
     "times_fed": 0
   }
