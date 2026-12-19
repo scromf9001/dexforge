@@ -3,7 +3,7 @@
     "username": "versothegoat",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1aac310c-1b9e-4cf0-bc50-b0e89960aeeb-profile_image-300x300.jpeg"
   },
-  "updated_at": "2026-12-19T17:40:07.783534+00:00",
+  "updated_at": "2026-12-19T19:19:12.932848+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1665,
+      "thrown": 1674,
       "success": 734,
-      "accuracy_percent": 44.08,
+      "accuracy_percent": 43.85,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 318,
+          "thrown": 324,
           "success": 95,
-          "accuracy_percent": 29.87
+          "accuracy_percent": 29.32
         },
         "great ball": {
-          "thrown": 1201,
+          "thrown": 1202,
           "success": 590,
-          "accuracy_percent": 49.13
+          "accuracy_percent": 49.08
         },
         "ultra ball": {
-          "thrown": 143,
+          "thrown": 145,
           "success": 46,
-          "accuracy_percent": 32.17
+          "accuracy_percent": 31.72
         },
         "master ball": {
           "thrown": 3,
@@ -177,34 +177,33 @@
         }
       }
     },
-    "pokecoins": 40518,
+    "pokecoins": 36868,
     "journey": {
-      "watch_hours": 484,
+      "watch_hours": 486,
       "follow_age": "9 Month(s), 14 Day(s)",
       "sub_age": "10 Month(s), 24 Day(s)",
       "sub_months": 11,
       "subs_gifted": 0,
-      "bits_donated": 7081,
+      "bits_donated": 7110,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
       "streams_watched": 227,
-      "chat_messages": 48305,
-      "commands_run": 70902,
-      "times_tagged": 9871,
+      "chat_messages": 48651,
+      "commands_run": 71331,
+      "times_tagged": 9912,
       "times_evolved": 167,
       "times_traded": 38,
       "times_eggs_hatched": 10,
       "ball_distribution": {
-        "poke ball": 19.1,
-        "great ball": 72.13,
-        "ultra ball": 8.59,
+        "poke ball": 19.35,
+        "great ball": 71.8,
+        "ultra ball": 8.66,
         "master ball": 0.18
       },
       "pokebag": {
         "Egg": 1,
-        "Great Ball": 20,
-        "Ultra Ball": 1
+        "Great Ball": 39
       }
     }
   },
@@ -16353,7 +16352,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 7135
+      "friendship_points": 7234
     },
     {
       "name": "Togetic",
@@ -16457,7 +16456,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 7135,
+      "friendship_points": 7234,
       "friendship_requirement": 2500,
       "friendship_progress_percent": 100
     },
@@ -37831,7 +37830,7 @@
     "primary_type": "Fairy",
     "secondary_type": null,
     "evolution_line_id": "87",
-    "friendship_points": 7135,
+    "friendship_points": 7234,
     "times_pet": 114,
     "times_fed": 18
   }
