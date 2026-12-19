@@ -3,13 +3,13 @@
     "username": "lamijamio",
     "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/75305d54-c7cc-40d1-bb9c-91fbe85943c7-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-17T17:31:07.553159+00:00",
+  "updated_at": "2026-12-19T18:41:22.682158+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 260,
-      "total_owned": 757,
-      "completion_percent": 67.36,
+      "unique_owned": 261,
+      "total_owned": 768,
+      "completion_percent": 67.62,
       "variants_available": 33,
       "variants_owned": 12
     },
@@ -35,15 +35,15 @@
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 52,
+        "owned": 53,
         "total": 135,
-        "completion_percent": 38.52,
+        "completion_percent": 39.26,
         "total_lines": 73,
         "lines_completed": 16
       }
     },
     "evolution": {
-      "total_evolutions_owned": 259,
+      "total_evolutions_owned": 260,
       "total_evolutions_available": 386,
       "lines_completed": 110,
       "total_lines": 202,
@@ -53,7 +53,7 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 165,
+        "1": 166,
         "2": 80,
         "3": 14
       }
@@ -120,9 +120,9 @@
         "completion_percent": 47.62
       },
       "ghost": {
-        "owned": 3,
+        "owned": 4,
         "total": 8,
-        "completion_percent": 37.5
+        "completion_percent": 50.0
       },
       "ice": {
         "owned": 7,
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1695,
-      "success": 788,
-      "accuracy_percent": 46.49,
+      "thrown": 1723,
+      "success": 799,
+      "accuracy_percent": 46.37,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 302,
-          "success": 89,
-          "accuracy_percent": 29.47
+          "thrown": 316,
+          "success": 91,
+          "accuracy_percent": 28.8
         },
         "great ball": {
-          "thrown": 1360,
-          "success": 684,
-          "accuracy_percent": 50.29
+          "thrown": 1372,
+          "success": 692,
+          "accuracy_percent": 50.44
         },
         "ultra ball": {
-          "thrown": 24,
-          "success": 6,
-          "accuracy_percent": 25.0
+          "thrown": 26,
+          "success": 7,
+          "accuracy_percent": 26.92
         },
         "master ball": {
           "thrown": 9,
@@ -177,34 +177,35 @@
         }
       }
     },
-    "pokecoins": 97953,
+    "pokecoins": 95993,
     "journey": {
-      "watch_hours": 1005,
-      "follow_age": "2 Year(s), 1 Month(s), 21 Day(s)",
-      "sub_age": "1 Year(s), 6 Month(s)",
+      "watch_hours": 1012,
+      "follow_age": "2 Year(s), 1 Month(s), 23 Day(s)",
+      "sub_age": "1 Year(s), 6 Month(s), 2 Day(s)",
       "sub_months": 19,
       "subs_gifted": 0,
       "bits_donated": 0,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 345,
-      "chat_messages": 9494,
-      "commands_run": 23027,
-      "times_tagged": 2250,
+      "streams_watched": 347,
+      "chat_messages": 9578,
+      "commands_run": 23314,
+      "times_tagged": 2281,
       "times_evolved": 112,
       "times_traded": 0,
       "times_eggs_hatched": 23,
       "ball_distribution": {
-        "poke ball": 17.82,
-        "great ball": 80.24,
-        "ultra ball": 1.42,
-        "master ball": 0.53
+        "poke ball": 18.34,
+        "great ball": 79.63,
+        "ultra ball": 1.51,
+        "master ball": 0.52
       },
       "pokebag": {
         "Egg": 1,
-        "Great Ball": 8,
-        "Master Ball": 2
+        "Great Ball": 16,
+        "Master Ball": 2,
+        "Ultra Ball": 3
       }
     }
   },
@@ -517,7 +518,7 @@
     },
     {
       "name": "Charmander",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 4,
       "form": "",
@@ -3751,7 +3752,7 @@
     },
     {
       "name": "Jigglypuff",
-      "count": 8,
+      "count": 9,
       "owned": true,
       "pokedex_number": 39,
       "form": "",
@@ -5601,7 +5602,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 30741
+      "friendship_points": 31201
     },
     {
       "name": "Arcanine",
@@ -5697,7 +5698,7 @@
       "evolvable_now": false,
       "requires_stone": true,
       "requires_trade": false,
-      "friendship_points": 30741
+      "friendship_points": 31201
     },
     {
       "name": "Poliwag",
@@ -15031,7 +15032,7 @@
     },
     {
       "name": "Sentret",
-      "count": 22,
+      "count": 23,
       "owned": true,
       "pokedex_number": 161,
       "form": "",
@@ -15167,7 +15168,7 @@
     },
     {
       "name": "Hoothoot",
-      "count": 8,
+      "count": 9,
       "owned": true,
       "pokedex_number": 163,
       "form": "",
@@ -17967,7 +17968,7 @@
     },
     {
       "name": "Yanma",
-      "count": 4,
+      "count": 5,
       "owned": true,
       "pokedex_number": 193,
       "form": "",
@@ -23343,7 +23344,7 @@
     },
     {
       "name": "Phanpy",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 231,
       "form": "",
@@ -25169,7 +25170,7 @@
     },
     {
       "name": "Treecko",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 252,
       "form": "",
@@ -25264,7 +25265,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -26897,7 +26898,7 @@
     },
     {
       "name": "Lotad",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 270,
       "form": "",
@@ -26980,7 +26981,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -27513,7 +27514,7 @@
     },
     {
       "name": "Taillow",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 276,
       "form": "",
@@ -32539,7 +32540,7 @@
     },
     {
       "name": "Swablu",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 333,
       "form": "",
@@ -34505,8 +34506,8 @@
     },
     {
       "name": "Shuppet",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 353,
       "form": "",
       "is_variant": false,
@@ -37831,7 +37832,7 @@
     "primary_type": "Fire",
     "secondary_type": null,
     "evolution_line_id": "25",
-    "friendship_points": 30741,
+    "friendship_points": 31201,
     "times_pet": 52,
     "times_fed": 0
   }
