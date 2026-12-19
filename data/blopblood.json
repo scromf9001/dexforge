@@ -3,13 +3,13 @@
     "username": "blopblood",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/d81b7f66-4f5f-4eec-bd3d-64e0ba6d2b10-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-18T19:16:39.323423+00:00",
+  "updated_at": "2026-12-19T17:15:40.477666+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 291,
-      "total_owned": 1378,
-      "completion_percent": 75.39,
+      "unique_owned": 292,
+      "total_owned": 1380,
+      "completion_percent": 75.65,
       "variants_available": 33,
       "variants_owned": 11
     },
@@ -35,17 +35,17 @@
       "3": {
         "generation": 3,
         "region": "Hoenn",
-        "owned": 62,
+        "owned": 63,
         "total": 135,
-        "completion_percent": 45.93,
+        "completion_percent": 46.67,
         "total_lines": 73,
-        "lines_completed": 21
+        "lines_completed": 22
       }
     },
     "evolution": {
-      "total_evolutions_owned": 291,
+      "total_evolutions_owned": 292,
       "total_evolutions_available": 386,
-      "lines_completed": 133,
+      "lines_completed": 134,
       "total_lines": 202,
       "stage_totals": {
         "1": 202,
@@ -55,7 +55,7 @@
       "stage_owned": {
         "1": 169,
         "3": 26,
-        "2": 96
+        "2": 97
       }
     },
     "types": {
@@ -120,9 +120,9 @@
         "completion_percent": 52.38
       },
       "ghost": {
-        "owned": 6,
+        "owned": 7,
         "total": 8,
-        "completion_percent": 75.0
+        "completion_percent": 87.5
       },
       "ice": {
         "owned": 9,
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 2657,
-      "success": 1217,
-      "accuracy_percent": 45.8,
+      "thrown": 2668,
+      "success": 1221,
+      "accuracy_percent": 45.76,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 407,
-          "success": 136,
-          "accuracy_percent": 33.42
+          "thrown": 410,
+          "success": 137,
+          "accuracy_percent": 33.41
         },
         "great ball": {
-          "thrown": 2101,
-          "success": 1014,
-          "accuracy_percent": 48.26
+          "thrown": 2106,
+          "success": 1017,
+          "accuracy_percent": 48.29
         },
         "ultra ball": {
-          "thrown": 142,
+          "thrown": 145,
           "success": 60,
-          "accuracy_percent": 42.25
+          "accuracy_percent": 41.38
         },
         "master ball": {
           "thrown": 7,
@@ -177,9 +177,9 @@
         }
       }
     },
-    "pokecoins": 3276,
+    "pokecoins": 6180,
     "journey": {
-      "watch_hours": 1125,
+      "watch_hours": 1127,
       "follow_age": "1 Year(s), 5 Month(s), 10 Day(s)",
       "sub_age": "1 Year(s), 2 Month(s), 28 Day(s)",
       "sub_months": 16,
@@ -188,28 +188,28 @@
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 325,
-      "chat_messages": 36846,
-      "commands_run": 59688,
-      "times_tagged": 6960,
-      "times_evolved": 91,
+      "streams_watched": 326,
+      "chat_messages": 36940,
+      "commands_run": 59858,
+      "times_tagged": 6986,
+      "times_evolved": 92,
       "times_traded": 7,
       "times_eggs_hatched": 36,
       "ball_distribution": {
-        "poke ball": 15.32,
-        "great ball": 79.07,
-        "ultra ball": 5.34,
+        "poke ball": 15.37,
+        "great ball": 78.94,
+        "ultra ball": 5.43,
         "master ball": 0.26
       },
       "pokebag": {
         "Egg": 1,
         "Fire Stone": 1,
-        "Great Ball": 10,
+        "Great Ball": 5,
         "Leaf Stone": 1,
         "Master Ball": 2,
         "Moon Stone": 2,
         "Thunder Stone": 1,
-        "Ultra Ball": 17
+        "Ultra Ball": 14
       }
     }
   },
@@ -5042,7 +5042,7 @@
     },
     {
       "name": "Meowth",
-      "count": 17,
+      "count": 18,
       "owned": true,
       "pokedex_number": 52,
       "form": "",
@@ -6852,7 +6852,7 @@
     },
     {
       "name": "Tentacool",
-      "count": 10,
+      "count": 11,
       "owned": true,
       "pokedex_number": 72,
       "form": "",
@@ -34510,7 +34510,7 @@
     },
     {
       "name": "Shuppet",
-      "count": 1,
+      "count": 3,
       "owned": true,
       "pokedex_number": 353,
       "form": "",
@@ -34587,7 +34587,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -34678,7 +34678,7 @@
     },
     {
       "name": "Duskull",
-      "count": 4,
+      "count": 1,
       "owned": true,
       "pokedex_number": 355,
       "form": "",
@@ -34754,16 +34754,16 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
-      "evolvable_now": true,
+      "line_complete": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 4188
+      "friendship_points": 4289
     },
     {
       "name": "Dusclops",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 356,
       "form": "",
       "is_variant": false,
@@ -34838,11 +34838,11 @@
           "evolution_stage": "2"
         }
       ],
-      "line_complete": false,
+      "line_complete": true,
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 4188
+      "friendship_points": 4289
     },
     {
       "name": "Tropius",
@@ -37836,7 +37836,7 @@
     "primary_type": "Ghost",
     "secondary_type": null,
     "evolution_line_id": "183",
-    "friendship_points": 4188,
+    "friendship_points": 4289,
     "times_pet": 30,
     "times_fed": 0
   }
