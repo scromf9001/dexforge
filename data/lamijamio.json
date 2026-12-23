@@ -3,12 +3,12 @@
     "username": "lamijamio",
     "avatar": "https://static-cdn.jtvnw.net/user-default-pictures-uv/75305d54-c7cc-40d1-bb9c-91fbe85943c7-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-19T18:41:22.682158+00:00",
+  "updated_at": "2026-12-21T18:48:17.486485+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
       "unique_owned": 261,
-      "total_owned": 768,
+      "total_owned": 773,
       "completion_percent": 67.62,
       "variants_available": 33,
       "variants_owned": 12
@@ -150,20 +150,20 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1723,
-      "success": 799,
-      "accuracy_percent": 46.37,
+      "thrown": 1732,
+      "success": 805,
+      "accuracy_percent": 46.48,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 316,
-          "success": 91,
-          "accuracy_percent": 28.8
+          "thrown": 321,
+          "success": 94,
+          "accuracy_percent": 29.28
         },
         "great ball": {
-          "thrown": 1372,
-          "success": 692,
-          "accuracy_percent": 50.44
+          "thrown": 1376,
+          "success": 695,
+          "accuracy_percent": 50.51
         },
         "ultra ball": {
           "thrown": 26,
@@ -177,33 +177,33 @@
         }
       }
     },
-    "pokecoins": 95993,
+    "pokecoins": 96236,
     "journey": {
-      "watch_hours": 1012,
-      "follow_age": "2 Year(s), 1 Month(s), 23 Day(s)",
-      "sub_age": "1 Year(s), 6 Month(s), 2 Day(s)",
+      "watch_hours": 1016,
+      "follow_age": "2 Year(s), 1 Month(s), 25 Day(s)",
+      "sub_age": "1 Year(s), 6 Month(s), 4 Day(s)",
       "sub_months": 19,
       "subs_gifted": 0,
       "bits_donated": 0,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 347,
-      "chat_messages": 9578,
-      "commands_run": 23314,
-      "times_tagged": 2281,
-      "times_evolved": 112,
+      "streams_watched": 348,
+      "chat_messages": 9599,
+      "commands_run": 23414,
+      "times_tagged": 2293,
+      "times_evolved": 113,
       "times_traded": 0,
-      "times_eggs_hatched": 23,
+      "times_eggs_hatched": 24,
       "ball_distribution": {
-        "poke ball": 18.34,
-        "great ball": 79.63,
-        "ultra ball": 1.51,
+        "poke ball": 18.53,
+        "great ball": 79.45,
+        "ultra ball": 1.5,
         "master ball": 0.52
       },
       "pokebag": {
         "Egg": 1,
-        "Great Ball": 16,
+        "Great Ball": 12,
         "Master Ball": 2,
         "Ultra Ball": 3
       }
@@ -1098,7 +1098,7 @@
     },
     {
       "name": "Caterpie",
-      "count": 3,
+      "count": 1,
       "owned": true,
       "pokedex_number": 10,
       "form": "",
@@ -1181,14 +1181,14 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": true,
+      "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
     },
     {
       "name": "Metapod",
-      "count": 2,
+      "count": 3,
       "owned": true,
       "pokedex_number": 11,
       "form": "",
@@ -1271,7 +1271,7 @@
         }
       ],
       "line_complete": false,
-      "evolvable_now": false,
+      "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
       "friendship_points": 0
@@ -1686,7 +1686,7 @@
     },
     {
       "name": "Pidgey",
-      "count": 9,
+      "count": 10,
       "owned": true,
       "pokedex_number": 16,
       "form": "",
@@ -5602,7 +5602,7 @@
       "evolvable_now": true,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 31201
+      "friendship_points": 31418
     },
     {
       "name": "Arcanine",
@@ -5698,7 +5698,7 @@
       "evolvable_now": false,
       "requires_stone": true,
       "requires_trade": false,
-      "friendship_points": 31201
+      "friendship_points": 31418
     },
     {
       "name": "Poliwag",
@@ -6542,7 +6542,7 @@
     },
     {
       "name": "Bellsprout",
-      "count": 4,
+      "count": 5,
       "owned": true,
       "pokedex_number": 69,
       "form": "",
@@ -16656,7 +16656,7 @@
     },
     {
       "name": "Mareep",
-      "count": 7,
+      "count": 8,
       "owned": true,
       "pokedex_number": 179,
       "form": "",
@@ -23896,7 +23896,7 @@
     },
     {
       "name": "Smoochum",
-      "count": 5,
+      "count": 6,
       "owned": true,
       "pokedex_number": 238,
       "form": "",
@@ -26228,7 +26228,7 @@
     },
     {
       "name": "Zigzagoon",
-      "count": 3,
+      "count": 4,
       "owned": true,
       "pokedex_number": 263,
       "form": "",
@@ -30994,7 +30994,7 @@
     },
     {
       "name": "Gulpin",
-      "count": 1,
+      "count": 2,
       "owned": true,
       "pokedex_number": 316,
       "form": "",
@@ -37832,7 +37832,7 @@
     "primary_type": "Fire",
     "secondary_type": null,
     "evolution_line_id": "25",
-    "friendship_points": 31201,
+    "friendship_points": 31418,
     "times_pet": 52,
     "times_fed": 0
   }
