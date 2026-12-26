@@ -3,12 +3,12 @@
     "username": "scromf9001",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/f86c512e-53d6-4871-89b0-2b1cb6ffa844-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-26T15:21:40.963529+00:00",
+  "updated_at": "2026-12-26T15:24:04.612950+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
       "unique_owned": 276,
-      "total_owned": 1480,
+      "total_owned": 1481,
       "completion_percent": 71.5,
       "variants_available": 33,
       "variants_owned": 9
@@ -189,9 +189,9 @@
       "primary_role": "Streamer",
       "sub_tier": "Tier 3",
       "streams_watched": 546,
-      "chat_messages": 20413,
-      "commands_run": 103651,
-      "times_tagged": 4891,
+      "chat_messages": 20415,
+      "commands_run": 103661,
+      "times_tagged": 4894,
       "times_evolved": 136,
       "times_traded": 34,
       "times_eggs_hatched": 41,
@@ -4877,7 +4877,7 @@
     },
     {
       "name": "Diglett",
-      "count": 30,
+      "count": 31,
       "owned": true,
       "pokedex_number": 50,
       "form": "",
