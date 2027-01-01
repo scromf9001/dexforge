@@ -3,7 +3,7 @@
     "username": "versothegoat",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1aac310c-1b9e-4cf0-bc50-b0e89960aeeb-profile_image-300x300.jpeg"
   },
-  "updated_at": "2027-01-01T19:06:06.980199+00:00",
+  "updated_at": "2027-01-01T20:55:51.109773+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
@@ -150,15 +150,15 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1790,
+      "thrown": 1792,
       "success": 776,
-      "accuracy_percent": 43.35,
+      "accuracy_percent": 43.3,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 401,
+          "thrown": 403,
           "success": 121,
-          "accuracy_percent": 30.17
+          "accuracy_percent": 30.02
         },
         "great ball": {
           "thrown": 1219,
@@ -177,10 +177,10 @@
         }
       }
     },
-    "pokecoins": 54737,
+    "pokecoins": 54817,
     "journey": {
       "watch_hours": 508,
-      "follow_age": "9 Month(s), 27 Day(s)",
+      "follow_age": "9 Month(s), 28 Day(s)",
       "sub_age": "Not Subscribed",
       "sub_months": 12,
       "subs_gifted": 0,
@@ -189,16 +189,16 @@
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
       "streams_watched": 234,
-      "chat_messages": 51570,
-      "commands_run": 75775,
-      "times_tagged": 10531,
+      "chat_messages": 51600,
+      "commands_run": 75829,
+      "times_tagged": 10536,
       "times_evolved": 172,
       "times_traded": 39,
       "times_eggs_hatched": 12,
       "ball_distribution": {
-        "poke ball": 22.4,
-        "great ball": 68.1,
-        "ultra ball": 9.27,
+        "poke ball": 22.49,
+        "great ball": 68.02,
+        "ultra ball": 9.26,
         "master ball": 0.22
       },
       "pokebag": {
@@ -16352,7 +16352,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8633
+      "friendship_points": 8653
     },
     {
       "name": "Togetic",
@@ -16456,7 +16456,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8633,
+      "friendship_points": 8653,
       "friendship_requirement": 2500,
       "friendship_progress_percent": 100
     },
@@ -37830,7 +37830,7 @@
     "primary_type": "Fairy",
     "secondary_type": null,
     "evolution_line_id": "87",
-    "friendship_points": 8633,
+    "friendship_points": 8653,
     "times_pet": 120,
     "times_fed": 18
   }
