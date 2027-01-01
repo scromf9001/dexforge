@@ -3,7 +3,7 @@
     "username": "versothegoat",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/1aac310c-1b9e-4cf0-bc50-b0e89960aeeb-profile_image-300x300.jpeg"
   },
-  "updated_at": "2027-01-01T17:39:36.548863+00:00",
+  "updated_at": "2027-01-01T19:06:06.980199+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
@@ -53,8 +53,8 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 147,
-        "2": 84,
+        "1": 146,
+        "2": 85,
         "3": 17
       }
     },
@@ -150,25 +150,25 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 1782,
-      "success": 774,
-      "accuracy_percent": 43.43,
+      "thrown": 1790,
+      "success": 776,
+      "accuracy_percent": 43.35,
       "most_used": "great ball",
       "details": {
         "poke ball": {
-          "thrown": 395,
-          "success": 119,
-          "accuracy_percent": 30.13
+          "thrown": 401,
+          "success": 121,
+          "accuracy_percent": 30.17
         },
         "great ball": {
-          "thrown": 1218,
+          "thrown": 1219,
           "success": 597,
-          "accuracy_percent": 49.01
+          "accuracy_percent": 48.97
         },
         "ultra ball": {
-          "thrown": 165,
+          "thrown": 166,
           "success": 54,
-          "accuracy_percent": 32.73
+          "accuracy_percent": 32.53
         },
         "master ball": {
           "thrown": 4,
@@ -177,9 +177,9 @@
         }
       }
     },
-    "pokecoins": 56039,
+    "pokecoins": 54737,
     "journey": {
-      "watch_hours": 507,
+      "watch_hours": 508,
       "follow_age": "9 Month(s), 27 Day(s)",
       "sub_age": "Not Subscribed",
       "sub_months": 12,
@@ -189,20 +189,21 @@
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
       "streams_watched": 234,
-      "chat_messages": 51395,
-      "commands_run": 75490,
-      "times_tagged": 10483,
-      "times_evolved": 171,
+      "chat_messages": 51570,
+      "commands_run": 75775,
+      "times_tagged": 10531,
+      "times_evolved": 172,
       "times_traded": 39,
       "times_eggs_hatched": 12,
       "ball_distribution": {
-        "poke ball": 22.17,
-        "great ball": 68.35,
-        "ultra ball": 9.26,
+        "poke ball": 22.4,
+        "great ball": 68.1,
+        "ultra ball": 9.27,
         "master ball": 0.22
       },
       "pokebag": {
-        "Great Ball": 27
+        "Egg": 1,
+        "Great Ball": 26
       }
     }
   },
@@ -1965,7 +1966,7 @@
     },
     {
       "name": "Rattata",
-      "count": 11,
+      "count": 12,
       "owned": true,
       "pokedex_number": 19,
       "form": "",
@@ -16351,7 +16352,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8546
+      "friendship_points": 8633
     },
     {
       "name": "Togetic",
@@ -16455,7 +16456,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 8546,
+      "friendship_points": 8633,
       "friendship_requirement": 2500,
       "friendship_progress_percent": 100
     },
@@ -26895,8 +26896,8 @@
     },
     {
       "name": "Lotad",
-      "count": 2,
-      "owned": true,
+      "count": 0,
+      "owned": false,
       "pokedex_number": 270,
       "form": "",
       "is_variant": false,
@@ -26985,8 +26986,8 @@
     },
     {
       "name": "Lombre",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 271,
       "form": "",
       "is_variant": false,
@@ -37829,7 +37830,7 @@
     "primary_type": "Fairy",
     "secondary_type": null,
     "evolution_line_id": "87",
-    "friendship_points": 8546,
+    "friendship_points": 8633,
     "times_pet": 120,
     "times_fed": 18
   }
