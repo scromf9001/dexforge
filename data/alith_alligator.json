@@ -3,13 +3,13 @@
     "username": "alith_alligator",
     "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/76b272c1-8c21-4a67-bfe9-ca2207b02106-profile_image-300x300.png"
   },
-  "updated_at": "2026-12-30T16:49:01.149527+00:00",
+  "updated_at": "2027-01-01T17:33:56.343091+00:00",
   "trainer_stats": {
     "pokedex": {
       "total_available": 386,
-      "unique_owned": 13,
-      "total_owned": 14,
-      "completion_percent": 3.37,
+      "unique_owned": 14,
+      "total_owned": 15,
+      "completion_percent": 3.63,
       "variants_available": 33,
       "variants_owned": 0
     },
@@ -17,9 +17,9 @@
       "1": {
         "generation": 1,
         "region": "Kanto",
-        "owned": 7,
+        "owned": 8,
         "total": 151,
-        "completion_percent": 4.64,
+        "completion_percent": 5.3,
         "total_lines": 78,
         "lines_completed": 0
       },
@@ -43,7 +43,7 @@
       }
     },
     "evolution": {
-      "total_evolutions_owned": 13,
+      "total_evolutions_owned": 14,
       "total_evolutions_available": 386,
       "lines_completed": 1,
       "total_lines": 202,
@@ -53,7 +53,7 @@
         "3": 45
       },
       "stage_owned": {
-        "1": 13
+        "1": 14
       }
     },
     "types": {
@@ -63,9 +63,9 @@
         "completion_percent": 6.06
       },
       "fire": {
-        "owned": 0,
+        "owned": 1,
         "total": 26,
-        "completion_percent": 0.0
+        "completion_percent": 3.85
       },
       "water": {
         "owned": 1,
@@ -148,20 +148,20 @@
       "total": 21
     },
     "pokeballs": {
-      "thrown": 33,
-      "success": 9,
-      "accuracy_percent": 27.27,
+      "thrown": 38,
+      "success": 10,
+      "accuracy_percent": 26.32,
       "most_used": "poke ball",
       "details": {
         "poke ball": {
-          "thrown": 22,
+          "thrown": 24,
           "success": 6,
-          "accuracy_percent": 27.27
+          "accuracy_percent": 25.0
         },
         "great ball": {
-          "thrown": 11,
-          "success": 3,
-          "accuracy_percent": 27.27
+          "thrown": 14,
+          "success": 4,
+          "accuracy_percent": 28.57
         },
         "ultra ball": {
           "thrown": 0,
@@ -175,33 +175,33 @@
         }
       }
     },
-    "pokecoins": 3276,
+    "pokecoins": 4188,
     "journey": {
-      "watch_hours": 17,
-      "follow_age": "11 Month(s), 23 Day(s)",
-      "sub_age": "12 Day(s)",
+      "watch_hours": 18,
+      "follow_age": "11 Month(s), 27 Day(s)",
+      "sub_age": "14 Day(s)",
       "sub_months": 2,
       "subs_gifted": 0,
       "bits_donated": 0,
       "total_donated": 0.0,
       "primary_role": "Subscriber",
       "sub_tier": "Tier 1",
-      "streams_watched": 23,
-      "chat_messages": 972,
-      "commands_run": 1297,
-      "times_tagged": 86,
+      "streams_watched": 24,
+      "chat_messages": 1034,
+      "commands_run": 1395,
+      "times_tagged": 99,
       "times_evolved": 0,
       "times_traded": 0,
       "times_eggs_hatched": 0,
       "ball_distribution": {
-        "poke ball": 66.67,
-        "great ball": 33.33,
+        "poke ball": 63.16,
+        "great ball": 36.84,
         "ultra ball": 0.0,
         "master ball": 0.0
       },
       "pokebag": {
         "Egg": 1,
-        "Great Ball": 19
+        "Great Ball": 16
       }
     }
   },
@@ -3556,8 +3556,8 @@
     },
     {
       "name": "Vulpix",
-      "count": 0,
-      "owned": false,
+      "count": 1,
+      "owned": true,
       "pokedex_number": 37,
       "form": "",
       "is_variant": false,
@@ -8556,7 +8556,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 704
+      "friendship_points": 757
     },
     {
       "name": "Muk",
@@ -8644,7 +8644,7 @@
       "evolvable_now": false,
       "requires_stone": false,
       "requires_trade": false,
-      "friendship_points": 704
+      "friendship_points": 757
     },
     {
       "name": "Shellder",
@@ -37828,7 +37828,7 @@
     "primary_type": "Poison",
     "secondary_type": null,
     "evolution_line_id": "38",
-    "friendship_points": 704,
+    "friendship_points": 757,
     "times_pet": 0,
     "times_fed": 0
   }
